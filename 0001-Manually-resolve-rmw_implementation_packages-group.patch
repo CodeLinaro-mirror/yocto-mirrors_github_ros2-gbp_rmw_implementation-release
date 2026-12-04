@@ -1,4 +1,4 @@
-From f24857f54ba87953861cfd9979846d875b51217e Mon Sep 17 00:00:00 2001
+From 059571e15140d73cd4a0ea8cfd50eef96aa0409d Mon Sep 17 00:00:00 2001
 From: Scott K Logan <logans@cottsay.net>
 Date: Fri, 24 Apr 2026 16:08:34 -0500
 Subject: [PATCH] Manually resolve rmw_implementation_packages group
@@ -8,7 +8,7 @@ Subject: [PATCH] Manually resolve rmw_implementation_packages group
  1 file changed, 11 insertions(+), 1 deletion(-)
 
 diff --git a/rpm/ros-lyrical-rmw-implementation.spec b/rpm/ros-lyrical-rmw-implementation.spec
-index db5cd67..8007082 100644
+index 44e2c98..a79c3c3 100644
 --- a/rpm/ros-lyrical-rmw-implementation.spec
 +++ b/rpm/ros-lyrical-rmw-implementation.spec
 @@ -1,6 +1,7 @@
@@ -18,7 +18,7 @@ index db5cd67..8007082 100644
 +%global _bloom_disable_groups 1
  
  Name:           ros-lyrical-rmw-implementation
- Version:        3.1.6
+ Version:        3.1.7
 @@ -13,6 +14,11 @@ Source0:        %{name}-%{version}.tar.gz
  BuildRequires:  bloom-rpm-macros
  BuildRequires:  cmake
