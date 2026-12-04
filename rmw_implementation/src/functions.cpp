@@ -62,7 +62,7 @@ attempt_to_load_one_rmw(const std::string & library)
   }
 
   try {
-    ret = std::make_shared<rcpputils::SharedLibrary>(std::filesystem::path{library_name});
+    ret = std::make_shared<rcpputils::SharedLibrary>(library_name);
   } catch (const std::exception & e) {
     RMW_SET_ERROR_MSG_WITH_FORMAT_STRING(
       "failed to load shared library '%s' due to %s",
@@ -535,7 +535,7 @@ RMW_INTERFACE_FN(
 RMW_INTERFACE_FN(
   rmw_send_response,
   rmw_ret_t, RMW_RET_ERROR,
-  3, ARG_TYPES(const rmw_service_t *, rmw_request_id_t *, const void *))
+  3, ARG_TYPES(const rmw_service_t *, rmw_request_id_t *, void *))
 
 RMW_INTERFACE_FN(
   rmw_service_response_publisher_get_actual_qos,
